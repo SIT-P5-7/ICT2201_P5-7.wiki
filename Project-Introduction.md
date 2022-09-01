@@ -8,7 +8,17 @@ To develop a Web-based workload scheduling application for a train operation div
 
 ## Project Features
 
+For employee:
 
+* System is to see job assignments, working hours engaged/assigned, and for employees to inform the system of their availabilities.
+* Indicate to the company any assigned jobs that they cannot fulfill ahead of time.
+* Assist with workload planning, employees should be able to indicate availabilities up to one month earlier.
+
+Administration staff:
+
+* The system is to visualize manpower availabilities, assigned jobs, and the allocating of jobs.
+* Should be able to visualize manpower availability at any time up to one month earlier.
+* Individual employee workload and availabilities should be visualized at a glance.
 
 ## Project Method Used
 
