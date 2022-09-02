@@ -29,3 +29,10 @@ Rational Unified Process (RUP)
 WordPress / Wix
 
 MySQL database management system
+
+## Addressing the Problem
+
+1. Allocate enough manpower for passenger carriages
+2. Staff able to see schedule done up by the Manager
+3. Only allow authorized admins to make changes in the system
+4. Have a dashboard for the Manager to view overall workload by the Staff
