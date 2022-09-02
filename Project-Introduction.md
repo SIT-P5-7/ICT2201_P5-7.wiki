@@ -13,12 +13,14 @@ For employee:
 * System is to see job assignments, working hours engaged/assigned, and for employees to inform the system of their availabilities.
 * Indicate to the company any assigned jobs that they cannot fulfill ahead of time.
 * Assist with workload planning, employees should be able to indicate availabilities up to one month earlier.
+* Able to edit availability up to 5 weeks ahead of time.
 
 Administration staff:
 
 * The system is to visualize manpower availabilities, assigned jobs, and the allocating of jobs.
 * Should be able to visualize manpower availability at any time up to one month earlier.
 * Individual employee workload and availabilities should be visualized at a glance.
+* IT administrators will oversee adding new staff and managers to the system.
 
 ## Project Method Used
 
