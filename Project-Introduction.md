@@ -31,6 +31,6 @@ MySQL database management system
 ## Addressing the Problem
 
 1. Allocate enough manpower for passenger carriages
-2. Staff able to see schedule done up by the Manager
-3. Only allow authorized admins to make changes in the system
-4. Have a dashboard for the Manager to view overall workload by the Staff
+2. Staff should be able to see the schedule done up by the Manager
+3. Only authorized admins are allowed to make changes in the system
+4. Create a dashboard for the Manager to view the overall workload of the Staff
