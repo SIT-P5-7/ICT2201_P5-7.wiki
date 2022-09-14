@@ -26,9 +26,9 @@ Administration staff:
 
 Rational Unified Process (RUP)
 
-## Tools Used?
+## Tools Used
 
-MySQL database management system
+Wordpress / Wix
 
 ## Addressing the Problem
 
