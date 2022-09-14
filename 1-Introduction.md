@@ -8,8 +8,9 @@ Balancing an employee’s workload is always challenging and a sensitive topic i
 ## 1.3 Intended Audience & Document Review
 
 ## 1.4 Reference & Acknowledgements
-_Guest, D. E. (2002) ‘Perspectives on the Study of Work-life Balance’, Social Science Information, 41(2), pp. 255–279. doi: 10.1177/0539018402041002005._
+_Guest, D. E. (2002) ‘Perspectives on the Study of Work-life Balance’, Social Science Information, 41(2)._
 _https://doi.org/10.1177/0539018402041002005_
+
 _Lupu, I. and Ruiz-Castro, M. (2021) “Work-Life Balance Is a Cycle, Not an Achievement”._
 _https://hbr.org/2021/01/work-life-balance-is-a-cycle-not-an-achievement_
 
