@@ -24,7 +24,7 @@ Administration staff:
 
 ## Project Method Used
 
-Rational Unified Process (RUP)
+Waterfall Method
 
 ## Tools Used
 
